@@ -1,0 +1,6 @@
+{
+  "name": "Pharma QMS Complaint System",
+  "description": "AI-Powered Pharmaceutical Quality Management System for complaint logging, GMP completeness auditing, risk classification, 5-Why & Fishbone RCA, CAPA tracking, and QA reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
